@@ -1,0 +1,42 @@
+{
+  "app_version": "11.3.0",
+  "kb_version": "KB 1.0",
+  "published_at": "2026-12-26T14:24:35.165062+00:00",
+  "kb": {
+    "file_name": "makien_reactor_kb.rar",
+    "archive_format": "rar",
+    "target_db": "makien_reactor_kb.db",
+    "download_url": "https://github.com/makien794/makien-updates/releases/download/v11.3.0-kb1/makien_reactor_kb.rar",
+    "sha256": "9e283736c1287b3aed7c2a1b56dc0d293e11891d011f68466f657b46e6d20118",
+    "size_bytes": 547356672
+  },
+  "app_update": {
+    "file_name": "PROJECT_MAKIEN_V11.3.0.exe",
+    "download_url": "https://github.com/makien794/makien-updates/releases/download/v11.3.0-kb1/PROJECT_MAKIEN_V11.3.0.exe",
+    "sha256": "",
+    "mandatory": false
+  },
+  "notes_ar": "تحديث دلتا قاعدة المعرفة (KB 1.0) — حزمة خفيفة بدلاً من ZIP الكامل.",
+  "studio_version": "V11.3.0",
+  "dtc_descriptions_count": 12122,
+  "dtc_descriptions_sha256": "90807b6d6d01bd3ad4c1203e1ef4e36b9c0d88114f0e38eb90e4ef59f0feda59",
+  "dtc_descriptions_file": "dtc_descriptions_all.json",
+  "studio_known_issue": "IndentationError at line 2184 in get_kb_update_status",
+  "update_mode": "delta_kb",
+  "kb_delta": {
+    "mode": "delta",
+    "release_tag": "kb-kb_1.0",
+    "file_name": "makien_kb_delta_KB_1.0.json",
+    "manifest_file": "manifest.json",
+    "schema": "PROJECT_MAKIEN_DELTA_KB_V1",
+    "since_rule_id": 0,
+    "max_rule_id": 5876,
+    "rule_count": 45,
+    "families": [
+      "KEFICO_CPXXX2"
+    ],
+    "size_bytes": 23273,
+    "sha256": "6aa1643c51d31f821592c53232259bbef0ad85c18303bacaaf38b5d60354735c",
+    "download_url": "https://github.com/makien794/makien-kb-updates/releases/download/kb-kb_1.0/makien_kb_delta_KB_1.0.json"
+  }
+}
