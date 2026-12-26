@@ -1,5 +1,5 @@
 {
-  "app_version": "11.3.0",
+  "app_version": "11.3.1",
   "kb_version": "KB 1.0",
   "published_at": "2026-12-26T14:24:35.165062+00:00",
   "kb": {
@@ -11,13 +11,13 @@
     "size_bytes": 547356672
   },
   "app_update": {
-    "file_name": "PROJECT_MAKIEN_V11.3.0.exe",
-    "download_url": "https://github.com/makien794/makien-updates/releases/download/v11.3.0-kb1/PROJECT_MAKIEN_V11.3.0.exe",
+    "file_name": "PROJECT_MAKIEN_V11.3.1.exe",
+    "download_url": "https://github.com/makien794/makien-updates/releases/download/v11.3.0-kb1/PROJECT_MAKIEN_V11.3.1.exe",
     "sha256": "",
-    "mandatory": false
+    "mandatory": true
   },
-  "notes_ar": "تحديث دلتا قاعدة المعرفة (KB 1.0) — حزمة خفيفة بدلاً من ZIP الكامل.",
-  "studio_version": "V11.3.0",
+  "notes_ar": "تحديث 11.3.1: دعم الدمج التلقائي لحزم الدلتا kb_delta وتطبيق حزمة KEFICO_CPXXX2 (45 قاعدة).",
+  "studio_version": "V11.3.1",
   "dtc_descriptions_count": 12122,
   "dtc_descriptions_sha256": "90807b6d6d01bd3ad4c1203e1ef4e36b9c0d88114f0e38eb90e4ef59f0feda59",
   "dtc_descriptions_file": "dtc_descriptions_all.json",
